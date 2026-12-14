@@ -15,6 +15,7 @@ class User(Base):
     username: Mapped[str | None] = mapped_column(String(100))
     language_code: Mapped[str| None] = mapped_column(String(100), nullable=True)
     created_at: Mapped[date] = mapped_column(Date)
+    email: Mapped[str | None] = mapped_column(String(255), nullable=True)
 
     subscribe = relationship("Subscribe", back_populates="users", cascade="all, delete-orphan")
 
