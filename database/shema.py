@@ -1,4 +1,4 @@
-from pydantic import BaseModel
+from pydantic import BaseModel, EmailStr
 from datetime import date
 
 class User(BaseModel):
@@ -18,3 +18,6 @@ class Subscribe(BaseModel):
     id: int
     price: int
     plan: str
+
+class EmailRequest(BaseModel):
+    email: EmailStr | None = None

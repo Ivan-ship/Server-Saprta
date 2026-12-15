@@ -1,7 +1,7 @@
 from database.model import User
 from sqlalchemy import select
 from datetime import datetime
-
+ 
 
 class CreateUser:
     def __init__(self, session):
