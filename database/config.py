@@ -8,6 +8,11 @@ class Settings(BaseSettings):
     DB_NAME: str
     CORS_ORIGINS: str
 
+    STMP_PASSWORD: str
+    SMTP_HOST: str
+    SMTP_PORT: int
+    SMTP_USER: str
+
     #Погружаем с .evn
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
@@ -23,6 +28,8 @@ class Settings(BaseSettings):
             for origin in self.CORS_ORIGINS.split(",")
             if origin.strip()
         ]
+    
+
 
         
 settings = Settings()
