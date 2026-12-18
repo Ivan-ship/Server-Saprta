@@ -13,6 +13,11 @@ class Settings(BaseSettings):
     SMTP_PORT: int
     SMTP_USER: str
 
+    REDIS_PASSWORD: str
+    REDIS_PORT: int
+    REDIS_HOST: str
+    REDIS_DB: str
+
     #Погружаем с .evn
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
