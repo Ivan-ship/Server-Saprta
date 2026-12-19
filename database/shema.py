@@ -21,3 +21,7 @@ class Subscribe(BaseModel):
 
 class EmailRequest(BaseModel):
     email: EmailStr | None = None
+
+class EmailVerify(BaseModel):
+    email: str
+    code: str

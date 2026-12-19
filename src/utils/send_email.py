@@ -29,10 +29,11 @@ async def send_message(email: str):
     finally:
         await smtp_client.quit()
 
+
 #Проверка кода
 async def verify(email: str, code: int):
     saved_code = await redis.get(f"verification:{email}")
-    if saved_code in None:
+    if saved_code is None:
         return False
     
     if saved_code != code:
