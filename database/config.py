@@ -17,6 +17,7 @@ class Settings(BaseSettings):
     REDIS_PORT: int
     REDIS_HOST: str
     REDIS_DB: str
+    REDIS_USERNAME: str
 
     #Погружаем с .evn
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")

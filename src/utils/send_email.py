@@ -31,13 +31,13 @@ async def send_message(email: str):
 
 
 #Проверка кода
-async def verify(email: str, code: int):
+async def verify(email: str, code: str):
     saved_code = await redis.get(f"verification:{email}")
     if saved_code is None:
         return False
     
-    if saved_code != code:
-        return "Не верный код!"
+    if saved_code != str(code):
+        return False
     
     await redis.delete(f"verification:{email}")
     return True

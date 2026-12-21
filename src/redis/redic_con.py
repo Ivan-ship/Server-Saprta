@@ -6,5 +6,6 @@ redis = Redis(
     port = settings.REDIS_PORT,
     db = settings.REDIS_DB,
     password = settings.REDIS_PASSWORD,
+    username = settings.REDIS_USERNAME,
     decode_responses=True
 )

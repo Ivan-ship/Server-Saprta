@@ -15,6 +15,6 @@ async def verify_email(data: EmailVerify):
         )
     
     return {
-        "succes": True,
+        "success": True,
         "message": "Успешно подтвержено!"
     }
