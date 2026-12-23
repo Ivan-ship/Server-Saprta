@@ -17,5 +17,6 @@ class AboutUser:
             )
         return {
             "id": user.id,
-            "username": user.username
+            "username": user.username,
+            "email": user.email
         }

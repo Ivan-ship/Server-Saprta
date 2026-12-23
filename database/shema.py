@@ -25,3 +25,7 @@ class EmailRequest(BaseModel):
 class EmailVerify(BaseModel):
     email: str
     code: str
+
+class CheckEmail(BaseModel):
+    id: int
+    email: str

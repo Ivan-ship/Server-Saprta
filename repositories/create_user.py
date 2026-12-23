@@ -19,6 +19,7 @@ class CreateUser:
                 last_name = tg_user.last_name,
                 username = tg_user.username,
                 language_code = tg_user.language_code,
+                email=None,
                 created_at = datetime.now()
             )
             self.session.add(user)

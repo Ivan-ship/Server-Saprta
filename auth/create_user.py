@@ -11,6 +11,6 @@ async def create_user(tg_user: User, session: AsyncSession = Depends(get_session
     repository = CreateUser(session)
     user = await repository.create_user(tg_user)
     return {
-        "message": "Успешная пегистрация",
+        "message": "Успешная регистрация",
         "user_id": user.id
     }
