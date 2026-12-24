@@ -11,4 +11,3 @@ class UserEmail:
         res = await self.session.execute(smtp)
         user = res.scalar_one_or_none()
         return user
-

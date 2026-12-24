@@ -1,6 +1,5 @@
 from database.model import User
 from sqlalchemy import select
-from fastapi import HTTPException
 
 class CheckedEmailRepos:
     def __init__(self, session):
@@ -27,3 +26,4 @@ class CheckedEmailRepos:
             "email_provided": True,
             "message": "Email успешно добавлен!"
         }
+

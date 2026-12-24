@@ -23,5 +23,10 @@ class CreateUser:
                 created_at = datetime.now()
             )
             self.session.add(user)
-            await self.session.commit()
+        else:
+            user.first_name = tg_user.first_name
+            user.last_name = tg_user.last_name
+            user.username = tg_user.username
+            user.language_code = tg_user.language_code
+        await self.session.commit()
         return user

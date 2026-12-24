@@ -7,6 +7,7 @@ from src.about_account import router as about_account
 from cors.cors_origin import setup_cors
 from auth.verify_code import router as verification
 from src.check_email import router as email
+from src.about_account import router as about_user_by_email
 
 app = FastAPI()
 
@@ -17,6 +18,7 @@ app.include_router(about_account)
 app.include_router(user_email)
 app.include_router(verification)
 app.include_router(email)
+app.include_router(about_user_by_email)
 
 
 @app.get("/")
