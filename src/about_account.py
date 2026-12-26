@@ -12,7 +12,6 @@ async def about_user_by_email(email: EmailStr = Query(...), session: AsyncSessio
     repository = AboutUser(session)
     return await repository.about_user_by_email(email)
 
-
 @router.get("/users/{tg_id}")
 async def about_account(tg_id: int, session: AsyncSession = Depends(get_session)):
     repository = AboutUser(session)

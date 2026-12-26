@@ -29,3 +29,7 @@ class EmailVerify(BaseModel):
 class CheckEmail(BaseModel):
     id: int
     email: str
+
+class ChangeEmail(BaseModel):
+    id:int
+    email:str

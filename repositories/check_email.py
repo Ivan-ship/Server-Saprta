@@ -26,4 +26,3 @@ class CheckedEmailRepos:
             "email_provided": True,
             "message": "Email успешно добавлен!"
         }
-
